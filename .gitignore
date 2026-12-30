@@ -1,0 +1,8 @@
+# Personal files stay on your computer
+config.toml
+data/
+library/
+base/*
+!base/example.md
+.env
+__pycache__/

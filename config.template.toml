@@ -1,0 +1,45 @@
+# Created by `python jobs.py init`. Edit freely; no code changes needed.
+# A phrase matches when all of its words are in the job title, in any order.
+
+[profile]
+name = {{NAME}}
+
+[gmail]
+address = {{EMAIL}}
+senders = ["jobalerts-noreply@linkedin.com", "jobs-noreply@linkedin.com"]
+
+[shortlist]
+min_score = 50          # raise for fewer jobs, lower for more
+
+# The best matching title group counts (groups do not add up).
+[[title]]
+points = 60
+phrases = {{BEST}}
+[[title]]
+points = 35
+phrases = {{GOOD}}
+
+[location]
+cities = {{CITIES}}
+city_points = 40
+remote = {{REMOTE}}
+remote_points = 40
+country = {{COUNTRY}}   # a job listed with only the country may be remote
+country_only_points = 20
+elsewhere_points = -40
+
+# Penalties lower the score; they do not hide a job on their own.
+[[penalty]]
+points = -35
+reason = "senior title"
+phrases = ["senior", "sr", "lead", "principal", "staff", "architect", "manager", "head", "director", "vp"]
+[[penalty]]
+points = -60
+reason = "internship or unpaid"
+phrases = ["intern", "internship", "unpaid", "volunteer"]
+
+# Used when you paste a job description (python jobs.py jd ID).
+[description]
+years_ok = {{YEARS}}    # warn when the post asks for more
+skills = {{SKILLS}}
+gaps = {{GAPS}}
