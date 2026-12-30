@@ -55,4 +55,8 @@ A job starts with points for its title, then gains or loses points for location,
 
 `python -m unittest discover tests`
 
-Not affiliated with LinkedIn, Google or Anthropic. MIT licensed.
+Not affiliated with LinkedIn, Google or Anthropic.
+
+## License
+
+Copyright (c) Swayam Gupta. Source-available and free to use for any purpose. You may change your own copy and send pull requests, but you may not copy the code into another project or use it to build a clone. See [LICENSE](LICENSE) for the full terms.
